@@ -1,0 +1,26 @@
+customer_id,first_name,last_name,email,customer_segment,status,created_at
+1,Aarav,Mehta,aarav.mehta@example.com,vip,active,2025-10-05 09:15:00
+2,Sophia,Martinez,sophia.martinez@example.com,regular,active,2025-10-12 14:20:00
+3,Liam,O'Connor,liam.oconnor@example.com,wholesale,active,2025-10-19 11:05:00
+4,Priya,Nair,priya.nair@example.com,vip,active,2025-11-02 16:40:00
+5,Noah,Williams,noah.williams@example.com,regular,active,2025-11-11 10:12:00
+6,Emma,Chen,emma.chen@example.com,vip,active,2025-11-18 13:30:00
+7,Lucas,Brown,lucas.brown@example.com,regular,active,2025-11-25 18:05:00
+8,Olivia,Johnson,olivia.johnson@example.com,regular,active,2025-12-03 08:50:00
+9,Ethan,Patel,ethan.patel@example.com,wholesale,active,2025-12-14 15:25:00
+10,Maya,Singh,maya.singh@example.com,regular,active,2025-12-21 12:10:00
+11,James,Anderson,james.anderson@example.com,regular,active,2026-01-08 09:45:00
+12,Isabella,Rossi,isabella.rossi@example.com,vip,active,2026-01-19 17:15:00
+13,Benjamin,Taylor,benjamin.taylor@example.com,regular,inactive,2026-01-27 11:30:00
+14,Ava,Kim,ava.kim@example.com,regular,active,2026-02-06 14:55:00
+15,Daniel,Garcia,daniel.garcia@example.com,wholesale,active,2026-02-18 10:20:00
+16,Mia,Robinson,mia.robinson@example.com,regular,active,2026-03-04 16:00:00
+17,Rohan,Sharma,rohan.sharma@example.com,vip,active,2026-03-22 13:45:00
+18,Charlotte,Lee,charlotte.lee@example.com,regular,active,2026-04-10 09:30:00
+19,Henry,Walker,henry.walker@example.com,regular,active,2026-05-03 15:10:00
+20,Amelia,Hall,amelia.hall@example.com,regular,active,2026-06-14 11:40:00
+21,Alexander,Young,alex.young@example.com,regular,inactive,2026-07-02 17:20:00
+22,Harper,King,harper.king@example.com,vip,active,2026-08-09 10:05:00
+23,Sebastian,Wright,sebastian.wright@example.com,regular,active,2026-09-12 14:35:00
+24,Zoe,Lopez,zoe.lopez@example.com,regular,active,2026-10-01 12:50:00
+25,Kabir,Verma,kabir.verma@example.com,wholesale,active,2026-10-20 16:15:00

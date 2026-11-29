@@ -1,0 +1,117 @@
+order_id,order_number,order_date,order_status,payment_status,customer_id,customer_name,product_name,category_name,quantity,unit_price,line_total
+1,ORD-202512-0001,2025-12-02 12:17:00,delivered,paid,1,Aarav Mehta,Noise-Cancelling Wireless Headphones,Electronics,1,149.99,149.99
+1,ORD-202512-0001,2025-12-02 12:17:00,delivered,paid,1,Aarav Mehta,All-Weather Windbreaker Jacket,Clothing & Apparel,2,89.99,179.98
+2,ORD-202512-0002,2025-12-06 15:34:00,delivered,paid,2,Sophia Martinez,Hydrating Hyaluronic Moisturizer,Beauty & Personal Care,1,28.99,28.99
+2,ORD-202512-0002,2025-12-06 15:34:00,delivered,paid,2,Sophia Martinez,USB-C 7-in-1 Aluminum Hub,Electronics,1,44.99,44.99
+3,ORD-202512-0003,2025-12-10 18:51:00,delivered,paid,3,Liam O'Connor,Designing Data-Intensive Systems,Books & Media,1,48.99,48.99
+4,ORD-202512-0004,2025-12-14 10:08:00,delivered,paid,6,Emma Chen,Insulated 32oz Stainless Bottle,Sports & Outdoors,1,29.99,29.99
+4,ORD-202512-0004,2025-12-14 10:08:00,delivered,paid,6,Emma Chen,Stainless Steel Electric Kettle,Home & Kitchen,1,64.99,64.99
+5,ORD-202512-0005,2025-12-18 13:25:00,delivered,paid,5,Noah Williams,Adjustable Dumbbell Pair 25lb,Sports & Outdoors,1,129.99,129.99
+5,ORD-202512-0005,2025-12-18 13:25:00,delivered,paid,5,Noah Williams,Portable 20000mAh Power Bank,Electronics,1,49.99,49.99
+5,ORD-202512-0005,2025-12-18 13:25:00,delivered,paid,5,Noah Williams,Stainless Steel Electric Kettle,Home & Kitchen,2,64.99,129.98
+6,ORD-202601-0006,2026-01-03 16:42:00,delivered,paid,6,Emma Chen,Digital Espresso & Pour-Over Scale,Home & Kitchen,1,45.99,45.99
+7,ORD-202601-0007,2026-01-07 19:59:00,delivered,paid,7,Lucas Brown,All-Weather Windbreaker Jacket,Clothing & Apparel,1,89.99,89.99
+8,ORD-202601-0008,2026-01-11 11:16:00,delivered,paid,17,Rohan Sharma,SPF 50 Mineral Daily Sunscreen,Beauty & Personal Care,2,24.99,49.98
+8,ORD-202601-0008,2026-01-11 11:16:00,delivered,paid,17,Rohan Sharma,Digital Espresso & Pour-Over Scale,Home & Kitchen,3,45.99,133.37
+9,ORD-202601-0009,2026-01-15 14:33:00,delivered,paid,9,Ethan Patel,Vitamin C Brightening Facial Serum,Beauty & Personal Care,2,34.99,69.98
+9,ORD-202601-0009,2026-01-15 14:33:00,delivered,paid,9,Ethan Patel,The Pragmatic Builder,Books & Media,1,34.99,34.99
+10,ORD-202602-0010,2026-02-04 17:50:00,delivered,paid,10,Maya Singh,Slim Stretch Chino Pants,Clothing & Apparel,1,59.99,59.99
+11,ORD-202602-0011,2026-02-08 09:07:00,cancelled,refunded,11,James Anderson,Mechanical Wireless Keyboard,Electronics,1,99.99,99.99
+12,ORD-202602-0012,2026-02-12 12:24:00,delivered,paid,12,Isabella Rossi,Lightweight Running Hoodie,Clothing & Apparel,2,54.99,109.98
+13,ORD-202602-0013,2026-02-16 15:41:00,delivered,paid,13,Benjamin Taylor,Non-Slip Natural Cork Yoga Mat,Sports & Outdoors,2,52.99,105.98
+13,ORD-202602-0013,2026-02-16 15:41:00,delivered,paid,13,Benjamin Taylor,USB-C 7-in-1 Aluminum Hub,Electronics,1,44.99,44.99
+14,ORD-202602-0014,2026-02-20 18:58:00,delivered,paid,14,Ava Kim,Smart LED Desk Lamp,Home & Kitchen,1,42.99,42.99
+15,ORD-202603-0015,2026-03-02 10:15:00,delivered,paid,15,Daniel Garcia,Insulated 32oz Stainless Bottle,Sports & Outdoors,2,29.99,59.98
+15,ORD-202603-0015,2026-03-02 10:15:00,delivered,paid,15,Daniel Garcia,Organic Cotton Crewneck T-Shirt,Clothing & Apparel,1,24.99,24.99
+15,ORD-202603-0015,2026-03-02 10:15:00,delivered,paid,15,Daniel Garcia,Merino Wool Quarter-Zip Sweater,Clothing & Apparel,3,94.99,275.46999999999997
+16,ORD-202603-0016,2026-03-06 13:32:00,delivered,paid,12,Isabella Rossi,USB-C 7-in-1 Aluminum Hub,Electronics,2,44.99,89.98
+16,ORD-202603-0016,2026-03-06 13:32:00,delivered,paid,12,Isabella Rossi,Botanical Hair Repair Oil,Beauty & Personal Care,2,26.99,53.98
+17,ORD-202603-0017,2026-03-10 16:49:00,delivered,paid,17,Rohan Sharma,Ceramic Non-Stick Skillet Set,Home & Kitchen,3,84.99,246.46999999999997
+18,ORD-202603-0018,2026-03-14 19:06:00,refunded,refunded,18,Charlotte Lee,27-Inch 4K IPS Monitor,Electronics,1,329.99,329.99
+18,ORD-202603-0018,2026-03-14 19:06:00,refunded,refunded,18,Charlotte Lee,Adjustable Dumbbell Pair 25lb,Sports & Outdoors,2,129.99,259.98
+19,ORD-202603-0019,2026-03-18 11:23:00,delivered,paid,19,Henry Walker,Hardcover Daily Focus Planner,Books & Media,4,22.99,89.66
+19,ORD-202603-0019,2026-03-18 11:23:00,delivered,paid,19,Henry Walker,Lightweight Running Hoodie,Clothing & Apparel,1,54.99,54.99
+20,ORD-202604-0020,2026-04-03 14:40:00,delivered,paid,17,Rohan Sharma,Noise-Cancelling Wireless Headphones,Electronics,1,149.99,149.99
+21,ORD-202604-0021,2026-04-07 17:57:00,delivered,paid,21,Alexander Young,Resistance Bands Pro Kit,Sports & Outdoors,1,32.99,32.99
+21,ORD-202604-0021,2026-04-07 17:57:00,delivered,paid,21,Alexander Young,Stainless Steel Electric Kettle,Home & Kitchen,1,64.99,64.99
+22,ORD-202604-0022,2026-04-11 09:14:00,delivered,paid,22,Harper King,Designing Data-Intensive Systems,Books & Media,1,48.99,48.99
+22,ORD-202604-0022,2026-04-11 09:14:00,delivered,paid,22,Harper King,SPF 50 Mineral Daily Sunscreen,Beauty & Personal Care,2,24.99,49.98
+22,ORD-202604-0022,2026-04-11 09:14:00,delivered,paid,22,Harper King,Vitamin C Brightening Facial Serum,Beauty & Personal Care,2,34.99,69.98
+23,ORD-202604-0023,2026-04-15 12:31:00,delivered,paid,23,Sebastian Wright,All-Weather Windbreaker Jacket,Clothing & Apparel,1,89.99,89.99
+23,ORD-202604-0023,2026-04-15 12:31:00,delivered,paid,23,Sebastian Wright,Modern SQL & Database Design,Books & Media,1,44.99,44.99
+24,ORD-202604-0024,2026-04-19 15:48:00,delivered,paid,17,Rohan Sharma,Insulated 32oz Stainless Bottle,Sports & Outdoors,2,29.99,59.98
+25,ORD-202605-0025,2026-05-04 18:05:00,delivered,paid,25,Kabir Verma,Resistance Bands Pro Kit,Sports & Outdoors,2,32.99,65.98
+25,ORD-202605-0025,2026-05-04 18:05:00,delivered,paid,25,Kabir Verma,Designing Data-Intensive Systems,Books & Media,3,48.99,142.07
+25,ORD-202605-0025,2026-05-04 18:05:00,delivered,paid,25,Kabir Verma,Mechanical Wireless Keyboard,Electronics,1,99.99,99.99
+26,ORD-202605-0026,2026-05-08 10:22:00,delivered,paid,1,Aarav Mehta,Digital Espresso & Pour-Over Scale,Home & Kitchen,1,45.99,45.99
+27,ORD-202605-0027,2026-05-12 13:39:00,delivered,paid,2,Sophia Martinez,Botanical Hair Repair Oil,Beauty & Personal Care,1,26.99,26.99
+27,ORD-202605-0027,2026-05-12 13:39:00,delivered,paid,2,Sophia Martinez,Hardcover Daily Focus Planner,Books & Media,1,22.99,22.99
+27,ORD-202605-0027,2026-05-12 13:39:00,delivered,paid,2,Sophia Martinez,Ceramic Non-Stick Skillet Set,Home & Kitchen,4,84.99,331.46
+28,ORD-202605-0028,2026-05-16 16:56:00,delivered,paid,9,Ethan Patel,Organic Cotton Crewneck T-Shirt,Clothing & Apparel,2,24.99,49.98
+29,ORD-202605-0029,2026-05-20 19:13:00,cancelled,refunded,4,Priya Nair,Insulated 32oz Stainless Bottle,Sports & Outdoors,3,29.99,86.97
+30,ORD-202606-0030,2026-06-02 11:30:00,delivered,paid,5,Noah Williams,Designing Data-Intensive Systems,Books & Media,4,48.99,191.06
+30,ORD-202606-0030,2026-06-02 11:30:00,delivered,paid,5,Noah Williams,Mechanical Wireless Keyboard,Electronics,1,99.99,99.99
+30,ORD-202606-0030,2026-06-02 11:30:00,delivered,paid,5,Noah Williams,Non-Slip Natural Cork Yoga Mat,Sports & Outdoors,1,52.99,52.99
+31,ORD-202606-0031,2026-06-06 14:47:00,delivered,paid,6,Emma Chen,SPF 50 Mineral Daily Sunscreen,Beauty & Personal Care,2,24.99,49.98
+31,ORD-202606-0031,2026-06-06 14:47:00,delivered,paid,6,Emma Chen,Botanical Hair Repair Oil,Beauty & Personal Care,2,26.99,53.98
+32,ORD-202606-0032,2026-06-10 17:04:00,delivered,paid,9,Ethan Patel,Non-Slip Natural Cork Yoga Mat,Sports & Outdoors,1,52.99,52.99
+33,ORD-202606-0033,2026-06-14 09:21:00,delivered,paid,8,Olivia Johnson,Smart LED Desk Lamp,Home & Kitchen,1,42.99,42.99
+33,ORD-202606-0033,2026-06-14 09:21:00,delivered,paid,8,Olivia Johnson,Organic Cotton Crewneck T-Shirt,Clothing & Apparel,2,24.99,49.98
+33,ORD-202606-0033,2026-06-14 09:21:00,delivered,paid,8,Olivia Johnson,USB-C 7-in-1 Aluminum Hub,Electronics,2,44.99,89.98
+34,ORD-202606-0034,2026-06-18 12:38:00,delivered,paid,9,Ethan Patel,Insulated 32oz Stainless Bottle,Sports & Outdoors,1,29.99,29.99
+35,ORD-202606-0035,2026-06-22 15:55:00,delivered,paid,10,Maya Singh,Noise-Cancelling Wireless Headphones,Electronics,1,149.99,149.99
+36,ORD-202607-0036,2026-07-03 18:12:00,delivered,paid,22,Harper King,Non-Slip Natural Cork Yoga Mat,Sports & Outdoors,1,52.99,52.99
+37,ORD-202607-0037,2026-07-07 10:29:00,refunded,refunded,12,Isabella Rossi,Botanical Hair Repair Oil,Beauty & Personal Care,2,26.99,53.98
+38,ORD-202607-0038,2026-07-11 13:46:00,delivered,paid,13,Benjamin Taylor,Resistance Bands Pro Kit,Sports & Outdoors,1,32.99,32.99
+38,ORD-202607-0038,2026-07-11 13:46:00,delivered,paid,13,Benjamin Taylor,Ultralight 25L Hiking Daypack,Sports & Outdoors,1,74.99,74.99
+39,ORD-202607-0039,2026-07-15 16:03:00,delivered,paid,14,Ava Kim,Stainless Steel Electric Kettle,Home & Kitchen,2,64.99,129.98
+39,ORD-202607-0039,2026-07-15 16:03:00,delivered,paid,14,Ava Kim,Smart LED Desk Lamp,Home & Kitchen,2,42.99,85.98
+40,ORD-202607-0040,2026-07-19 19:20:00,delivered,paid,3,Liam O'Connor,Insulated 32oz Stainless Bottle,Sports & Outdoors,3,29.99,86.97
+41,ORD-202608-0041,2026-08-04 11:37:00,delivered,paid,16,Mia Robinson,Portable 20000mAh Power Bank,Electronics,1,49.99,49.99
+42,ORD-202608-0042,2026-08-08 14:54:00,delivered,paid,17,Rohan Sharma,Portable 20000mAh Power Bank,Electronics,1,49.99,49.99
+43,ORD-202608-0043,2026-08-12 17:11:00,cancelled,refunded,18,Charlotte Lee,USB-C 7-in-1 Aluminum Hub,Electronics,1,44.99,44.99
+43,ORD-202608-0043,2026-08-12 17:11:00,cancelled,refunded,18,Charlotte Lee,Ultralight 25L Hiking Daypack,Sports & Outdoors,2,74.99,149.98
+43,ORD-202608-0043,2026-08-12 17:11:00,cancelled,refunded,18,Charlotte Lee,Vitamin C Brightening Facial Serum,Beauty & Personal Care,1,34.99,34.99
+44,ORD-202608-0044,2026-08-16 09:28:00,delivered,paid,1,Aarav Mehta,Botanical Hair Repair Oil,Beauty & Personal Care,1,26.99,26.99
+44,ORD-202608-0044,2026-08-16 09:28:00,delivered,paid,1,Aarav Mehta,Vitamin C Brightening Facial Serum,Beauty & Personal Care,1,34.99,34.99
+44,ORD-202608-0044,2026-08-16 09:28:00,delivered,paid,1,Aarav Mehta,Portable 20000mAh Power Bank,Electronics,1,49.99,49.99
+45,ORD-202608-0045,2026-08-20 12:45:00,delivered,paid,20,Amelia Hall,Digital Espresso & Pour-Over Scale,Home & Kitchen,4,45.99,179.36
+46,ORD-202608-0046,2026-08-24 15:02:00,delivered,paid,21,Alexander Young,Resistance Bands Pro Kit,Sports & Outdoors,1,32.99,32.99
+47,ORD-202609-0047,2026-09-02 18:19:00,delivered,paid,22,Harper King,Precision Beard & Grooming Kit,Beauty & Personal Care,2,49.99,99.98
+47,ORD-202609-0047,2026-09-02 18:19:00,delivered,paid,22,Harper King,SPF 50 Mineral Daily Sunscreen,Beauty & Personal Care,2,24.99,49.98
+48,ORD-202609-0048,2026-09-06 10:36:00,delivered,paid,4,Priya Nair,Organic Cotton Crewneck T-Shirt,Clothing & Apparel,1,24.99,24.99
+49,ORD-202609-0049,2026-09-10 13:53:00,cancelled,refunded,24,Zoe Lopez,USB-C 7-in-1 Aluminum Hub,Electronics,1,44.99,44.99
+49,ORD-202609-0049,2026-09-10 13:53:00,cancelled,refunded,24,Zoe Lopez,Merino Wool Quarter-Zip Sweater,Clothing & Apparel,1,94.99,94.99
+50,ORD-202609-0050,2026-09-14 16:10:00,delivered,paid,25,Kabir Verma,Designing Data-Intensive Systems,Books & Media,1,48.99,48.99
+50,ORD-202609-0050,2026-09-14 16:10:00,delivered,paid,25,Kabir Verma,USB-C 7-in-1 Aluminum Hub,Electronics,1,44.99,44.99
+50,ORD-202609-0050,2026-09-14 16:10:00,delivered,paid,25,Kabir Verma,Vitamin C Brightening Facial Serum,Beauty & Personal Care,3,34.99,101.47
+51,ORD-202609-0051,2026-09-18 19:27:00,delivered,paid,1,Aarav Mehta,Precision Beard & Grooming Kit,Beauty & Personal Care,2,49.99,99.98
+51,ORD-202609-0051,2026-09-18 19:27:00,delivered,paid,1,Aarav Mehta,The Pragmatic Builder,Books & Media,1,34.99,34.99
+52,ORD-202609-0052,2026-09-22 11:44:00,delivered,paid,3,Liam O'Connor,Hardcover Daily Focus Planner,Books & Media,4,22.99,89.66
+52,ORD-202609-0052,2026-09-22 11:44:00,delivered,paid,3,Liam O'Connor,Designing Data-Intensive Systems,Books & Media,1,48.99,48.99
+53,ORD-202610-0053,2026-10-03 14:01:00,delivered,paid,3,Liam O'Connor,Organic Cotton Crewneck T-Shirt,Clothing & Apparel,2,24.99,49.98
+53,ORD-202610-0053,2026-10-03 14:01:00,delivered,paid,3,Liam O'Connor,Stainless Steel Electric Kettle,Home & Kitchen,1,64.99,64.99
+54,ORD-202610-0054,2026-10-07 17:18:00,delivered,paid,4,Priya Nair,Adjustable Dumbbell Pair 25lb,Sports & Outdoors,1,129.99,129.99
+55,ORD-202610-0055,2026-10-11 09:35:00,delivered,paid,5,Noah Williams,SPF 50 Mineral Daily Sunscreen,Beauty & Personal Care,1,24.99,24.99
+55,ORD-202610-0055,2026-10-11 09:35:00,delivered,paid,5,Noah Williams,USB-C 7-in-1 Aluminum Hub,Electronics,1,44.99,44.99
+56,ORD-202610-0056,2026-10-15 12:52:00,delivered,paid,12,Isabella Rossi,Hydrating Hyaluronic Moisturizer,Beauty & Personal Care,3,28.99,84.07
+56,ORD-202610-0056,2026-10-15 12:52:00,delivered,paid,12,Isabella Rossi,Digital Espresso & Pour-Over Scale,Home & Kitchen,2,45.99,91.98
+56,ORD-202610-0056,2026-10-15 12:52:00,delivered,paid,12,Isabella Rossi,Portable 20000mAh Power Bank,Electronics,2,49.99,99.98
+57,ORD-202610-0057,2026-10-19 15:09:00,shipped,paid,7,Lucas Brown,Non-Slip Natural Cork Yoga Mat,Sports & Outdoors,1,52.99,52.99
+57,ORD-202610-0057,2026-10-19 15:09:00,shipped,paid,7,Lucas Brown,Noise-Cancelling Wireless Headphones,Electronics,2,149.99,299.98
+57,ORD-202610-0057,2026-10-19 15:09:00,shipped,paid,7,Lucas Brown,Ultralight 25L Hiking Daypack,Sports & Outdoors,4,74.99,292.46
+58,ORD-202610-0058,2026-10-23 18:26:00,pending,unpaid,8,Olivia Johnson,Mechanical Wireless Keyboard,Electronics,1,99.99,99.99
+59,ORD-202611-0059,2026-11-04 10:43:00,delivered,paid,9,Ethan Patel,All-Weather Windbreaker Jacket,Clothing & Apparel,2,89.99,179.98
+59,ORD-202611-0059,2026-11-04 10:43:00,delivered,paid,9,Ethan Patel,Hardcover Daily Focus Planner,Books & Media,1,22.99,22.99
+60,ORD-202611-0060,2026-11-08 13:00:00,shipped,paid,9,Ethan Patel,Organic Cotton Crewneck T-Shirt,Clothing & Apparel,1,24.99,24.99
+60,ORD-202611-0060,2026-11-08 13:00:00,shipped,paid,9,Ethan Patel,Hydrating Hyaluronic Moisturizer,Beauty & Personal Care,2,28.99,57.98
+61,ORD-202611-0061,2026-11-12 16:17:00,processing,paid,11,James Anderson,Noise-Cancelling Wireless Headphones,Electronics,4,149.99,584.96
+61,ORD-202611-0061,2026-11-12 16:17:00,processing,paid,11,James Anderson,Lightweight Running Hoodie,Clothing & Apparel,1,54.99,54.99
+61,ORD-202611-0061,2026-11-12 16:17:00,processing,paid,11,James Anderson,Mechanical Wireless Keyboard,Electronics,1,99.99,99.99
+62,ORD-202611-0062,2026-11-16 19:34:00,confirmed,paid,12,Isabella Rossi,Clean Architecture Handbook,Books & Media,4,39.99,155.96
+62,ORD-202611-0062,2026-11-16 19:34:00,confirmed,paid,12,Isabella Rossi,Mechanical Wireless Keyboard,Electronics,2,99.99,199.98
+63,ORD-202611-0063,2026-11-20 11:51:00,pending,paid,13,Benjamin Taylor,Noise-Cancelling Wireless Headphones,Electronics,1,149.99,149.99
+64,ORD-202611-0064,2026-11-24 14:08:00,pending,unpaid,22,Harper King,Mechanical Wireless Keyboard,Electronics,1,99.99,99.99
+65,ORD-202611-0065,2026-11-26 17:25:00,pending,paid,15,Daniel Garcia,Resistance Bands Pro Kit,Sports & Outdoors,1,32.99,32.99
+65,ORD-202611-0065,2026-11-26 17:25:00,pending,paid,15,Daniel Garcia,Vitamin C Brightening Facial Serum,Beauty & Personal Care,1,34.99,34.99
+65,ORD-202611-0065,2026-11-26 17:25:00,pending,paid,15,Daniel Garcia,Hydrating Hyaluronic Moisturizer,Beauty & Personal Care,1,28.99,28.99

@@ -1,0 +1,31 @@
+product_id,product_name,stock_quantity,reserved_quantity,available_stock,reorder_level,warehouse_location
+1,Noise-Cancelling Wireless Headphones,42,2,40,12,WH-02-A01
+2,USB-C 7-in-1 Aluminum Hub,49,0,49,12,WH-02-A02
+3,Mechanical Wireless Keyboard,56,0,56,12,WH-02-A03
+4,27-Inch 4K IPS Monitor,3,1,2,12,WH-02-A04
+5,Portable 20000mAh Power Bank,70,0,70,12,WH-02-A05
+6,Organic Cotton Crewneck T-Shirt,77,2,75,12,WH-03-A06
+7,All-Weather Windbreaker Jacket,84,0,84,12,WH-03-A07
+8,Slim Stretch Chino Pants,91,0,91,12,WH-03-A08
+9,Merino Wool Quarter-Zip Sweater,5,0,5,12,WH-03-A09
+10,Lightweight Running Hoodie,40,0,40,12,WH-03-A10
+11,Digital Espresso & Pour-Over Scale,47,0,47,10,WH-01-A11
+12,Stainless Steel Electric Kettle,54,0,54,10,WH-01-A12
+13,Cast Iron Dutch Oven 5-Quart,4,0,4,10,WH-01-A13
+14,Smart LED Desk Lamp,68,0,68,10,WH-01-A14
+15,Ceramic Non-Stick Skillet Set,75,0,75,10,WH-01-A15
+16,Designing Data-Intensive Systems,82,0,82,10,WH-02-A16
+17,Clean Architecture Handbook,89,0,89,10,WH-02-A17
+18,The Pragmatic Builder,96,0,96,10,WH-02-A18
+19,Hardcover Daily Focus Planner,38,2,36,10,WH-02-A19
+20,Modern SQL & Database Design,45,0,45,10,WH-02-A20
+21,Non-Slip Natural Cork Yoga Mat,6,0,6,10,WH-03-A21
+22,Insulated 32oz Stainless Bottle,59,2,57,10,WH-03-A22
+23,Adjustable Dumbbell Pair 25lb,66,0,66,10,WH-03-A23
+24,Resistance Bands Pro Kit,73,0,73,10,WH-03-A24
+25,Ultralight 25L Hiking Daypack,80,0,80,10,WH-03-A25
+26,Vitamin C Brightening Facial Serum,2,1,1,12,WH-01-A26
+27,Hydrating Hyaluronic Moisturizer,94,0,94,12,WH-01-A27
+28,Botanical Hair Repair Oil,36,0,36,12,WH-01-A28
+29,Precision Beard & Grooming Kit,43,0,43,12,WH-01-A29
+30,SPF 50 Mineral Daily Sunscreen,50,0,50,12,WH-01-A30
